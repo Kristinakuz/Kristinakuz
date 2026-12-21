@@ -29,3 +29,26 @@ This portfolio documents my technical projects, hands-on labs, automation initia
 | Version Control | Git, GitHub |
 
 My technical background encompasses professional experience, academic coursework, independent projects, and ongoing professional development.
+
+## Education
+
+- **Wayne State University | Mike Ilitch School of Business**
+  - Bachelor of Science in Business Administration (BSBA)
+  - Technology, Information Systems & Analytics
+  - May 2026
+
+- **Macomb Community College**
+  - Cybersecurity Bootcamp
+  - April 2026
+
+## Certifications
+
+- **CompTIA Security+ (SY0-701)**
+  - Earned April 2026
+
+## Professional Development
+
+- CMMC Certified Professional (CCP) - In Progress
+- NIST SP 800-171 and CMMC Assessment Methodology
+- Federal Acquisition Regulation (FAR)
+- Defense Federal Acquisition Regulation Supplement (DFARS)
