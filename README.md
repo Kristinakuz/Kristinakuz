@@ -52,3 +52,9 @@ My technical background encompasses professional experience, academic coursework
 - NIST SP 800-171 and CMMC Assessment Methodology
 - Federal Acquisition Regulation (FAR)
 - Defense Federal Acquisition Regulation Supplement (DFARS)
+
+## Connect With Me
+
+- **Location:** Metro Detroit, Michigan
+- **LinkedIn:** [Kristina Kuzmanovski](www.linkedin.com/in/kristina-kuzmanovski)
+- **GitHub:** [Kristinakuz](https://github.com/Kristinakuz)
